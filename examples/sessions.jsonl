@@ -1,0 +1,12 @@
+{"session": 1, "role": "user", "content": "天文社的新望远镜有名字了，叫星桥。", "ts": 1791763200}
+{"session": 1, "role": "assistant", "content": "记下了，星桥。", "ts": 1791763230}
+{"session": 1, "role": "user", "content": "周末去山顶观星。", "ts": 1791763260}
+{"session": 1, "role": "assistant", "content": "你打算几点出发？", "ts": 1791763290}
+{"session": 1, "role": "user", "content": "七点出发。", "ts": 1791763320}
+{"session": 1, "role": "assistant", "content": "好，记得带保暖衣物。", "ts": 1791763350}
+{"session": 1, "role": "user", "content": "今天整理了观星记录。", "ts": 1791763380}
+{"session": 1, "role": "assistant", "content": "这次观测顺利吗？", "ts": 1791763410}
+{"session": 1, "role": "user", "content": "很顺利，拍到了月亮。", "ts": 1791763440}
+{"session": 1, "role": "assistant", "content": "真不错！", "ts": 1791763470}
+{"session": 2, "role": "user", "content": "望远镜昨天改名了，现在叫夜航，以前叫星桥。", "ts": 1793232300}
+{"session": 2, "role": "assistant", "content": "明白，以后就用夜航这个名字。", "ts": 1793232330}
